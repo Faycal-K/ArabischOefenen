@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
     <title>Arabische Woorden Leren</title>
@@ -7,34 +7,17 @@
     <meta charset="utf-8" />
   </head>
   <body>
-    <main id="game-body">
-      <h1>Arabische Woorden</h1>
-      <p id="question">
-        <!--Question will be displayed when user presses start-->
-        Wat betekent <span id="arabic-word" class="big-word"></span> ?
-      </p>
-
-      <!--Input field will be displayed when user presses start-->
-      <input type="text" id="user-answer" name="user-answer" />
-
-      <p id="incorrect">
-        <!--Will be displayed when answer is incorrect-->
-        <img src="img/incorrect.png" alt="incorrect logo" /> Incorrect!
-      </p>
-      <p id="correct">
-        <!--Will be displayed when answer is correct-->
-        <img src="img/correct.png" alt="correct logo" /> Correct!
-      </p>
-
-      <!--Result will be filled through Javascript functions-->
-      <div id="result"></div>
-
-      <!--Button to start the game-->
-      <button id="start-game" onclick="playGame()">Start</button>
-
-      <!--Button to go the next question-->
-      <button id="next-question" onclick="next()">Volgende</button>
+    <main id="books">
+      <!--Button to choose a book-->
+      <h1>Kies van welke boek je wilt leren!</h1>
+      <div id="books-links">
+        <a class="books-link" href="madinah-book1/madinah-book-1.html"
+          >Madinah 1</a
+        >
+        <a class="books-link" href="madinah-book2/madinah-book-2.html"
+          >Madinah 2</a
+        >
+      </div>
     </main>
-    <script src="script.js"></script>
   </body>
 </html>
