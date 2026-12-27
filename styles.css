@@ -3,6 +3,16 @@
   font-family: "Andale Mono";
 }
 
+#books-links {
+  display: flex;
+  justify-content: center;
+  column-gap: 5vw;
+}
+
+.books-link {
+  font-size: 5vh;
+}
+
 body {
   background-color: #d5f7f6;
 }
